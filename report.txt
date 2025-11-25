@@ -1,0 +1,81 @@
+======================================================================
+        APACHE LOG ANOMALY DETECTION REPORT
+======================================================================
+Generated: 2025-11-25 11:54:21
+Log File: sample.log
+======================================================================
+
+SUMMARY STATISTICS
+----------------------------------------------------------------------
+Total Requests Analyzed: 42
+Unique IP Addresses: 10
+Failed Requests: 15
+Success Rate: 64.29%
+
+SUSPICIOUS ACTIVITY: FAILED LOGIN ATTEMPTS
+----------------------------------------------------------------------
+Threshold: 3 or more failed attempts
+
+IP Address           Failed Attempts      Threat Level
+----------------------------------------------------------------------
+203.0.113.45         11                   CRITICAL
+10.0.0.50            4                    MEDIUM
+
+SUSPICIOUS ACTIVITY: HIGH REQUEST VOLUME
+----------------------------------------------------------------------
+Threshold: 50 or more total requests
+
+No abnormal request volume detected.
+
+SUSPICIOUS ACTIVITY: RAPID REQUEST PATTERNS
+----------------------------------------------------------------------
+IPs making 20+ requests (potential DDoS/scanning)
+
+IP Address           Request Count        Assessment
+----------------------------------------------------------------------
+198.51.100.23        20                   Suspicious
+
+SUSPICIOUS ACTIVITY: MULTIPLE USER AGENTS
+----------------------------------------------------------------------
+IPs using multiple user agents (potential bot activity)
+
+No suspicious user agent patterns detected.
+
+TOP 10 MOST ACTIVE IP ADDRESSES
+----------------------------------------------------------------------
+Rank     IP Address           Request Count       
+----------------------------------------------------------------------
+1        198.51.100.23        20                  
+2        203.0.113.45         11                  
+3        10.0.0.50            4                   
+4        192.168.1.100        1                   
+5        192.168.1.101        1                   
+6        192.168.1.102        1                   
+7        192.168.1.103        1                   
+8        192.168.1.104        1                   
+9        192.168.1.105        1                   
+10       192.168.1.106        1                   
+
+SECURITY RECOMMENDATIONS
+----------------------------------------------------------------------
+⚠ 3 suspicious IP(s) detected
+
+• IMMEDIATE: Block or rate-limit IPs with repeated failed logins
+  - Implement account lockout policies
+  - Consider CAPTCHA for login pages
+
+• Deploy bot detection mechanisms
+  - Use Web Application Firewall (WAF)
+  - Implement behavioral analysis
+
+
+======================================================================
+CONCLUSION
+======================================================================
+Moderate security concerns detected. Review the flagged IPs and
+implement recommended security measures. Monitor for continued
+suspicious activity.
+
+======================================================================
+End of Report
+======================================================================
